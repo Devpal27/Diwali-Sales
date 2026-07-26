@@ -107,12 +107,6 @@ The following analyses were performed:
 
 ## 🚀 How to Run
 
-Clone the repository:
-
-```bash
-git clone <your-repository-link>
-```
-
 Install the required libraries:
 
 ```bash
